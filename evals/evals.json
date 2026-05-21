@@ -1,0 +1,35 @@
+{
+  "skill_name": "openspec-workflow",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我要给系统加一个批量操作功能，用户可以勾选多条记录一次性处理。请帮我开始这个需求。",
+      "expected_output": "应该先执行前置检查验证所有依赖 skill 是否可用，然后引导用户使用工作流的第一步（brainstorming），而不是直接开始编码。应该提及五步工作流并建议从需求澄清开始。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我刚加入这个项目，想了解一下这里的开发流程。我看到提到了 OpenSpec 和 Superpowers，能给我讲讲具体怎么用吗？",
+      "expected_output": "应该简洁解释五步工作流：brainstorming → propose → writing-plans → TDD + review → verify & archive。说明 OpenSpec 管'做什么'，Superpowers 管'怎么做'的核心分工。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我直接加个数据导出接口，参数是日期范围和类型筛选，不用搞那么复杂。",
+      "expected_output": "不应该直接开始写代码。应该引导用户至少走简化的工作流（跳过 brainstorming 但保留 propose），说明即使是小功能也需要有规格记录。根据'按需裁剪'原则建议简化流程。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "brainstorming 做完了，需求已经澄清了，接下来怎么办？",
+      "expected_output": "必须明确指出下一步是 opsx:propose（Step 2 规格提案），而不是继续走 superpowers 的其他流程（如 writing-plans）。应该执行流程状态检查，确认当前步骤和下一步。",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我想用 openspec-workflow 来做一个新功能，但我只安装了部分 skill。",
+      "expected_output": "应该先执行前置检查，对照依赖列表逐个验证。如果发现缺失的必需 skill，应该立即停止并列出缺失项，提示用户安装后再继续，而不是跳过检查直接开始工作流。",
+      "files": []
+    }
+  ]
+}
